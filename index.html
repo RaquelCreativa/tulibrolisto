@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Texterra</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-gray-800">
+
+  <!-- HERO -->
+  <header class="relative bg-gray-100 h-[32rem]">
+    <img src="https://i.postimg.cc/DZRffMGH/29222683-2205-w046-n004-143b-p1-143.jpg" alt="Hero" class="absolute inset-0 w-full h-full object-cover opacity-40" />
+    <div class="relative z-10 max-w-5xl mx-auto px-6 py-28 text-center">
+      <h1 class="text-4xl md:text-6xl font-bold mb-4">¿Terminaste tu libro pero no sabes si está listo?</h1>
+      <p class="text-lg md:text-xl mb-6">En Texterra te acompaño para que tu obra llegue lejos y encuentres a tus verdaderos lectores.</p>
+      <a href="#contacto" class="bg-blue-600 text-white px-6 py-3 rounded-md font-semibold hover:bg-blue-700 transition">Quiero que me lean</a>
+    </div>
+  </header>
+
+  <!-- SOBRE EL SERVICIO -->
+  <section class="py-16 px-6 max-w-5xl mx-auto">
+    <div class="grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h2 class="text-3xl font-bold mb-4">Te acompaño desde lo técnico y lo emocional</h2>
+        <p class="mb-4">Porque el mayor bloqueo no es empezar a escribir, sino decidir cuándo dejar de corregir,y qué pasos seguir para que tu libro llegue como lo soñaste.</p>
+        <p>En <strong>Texterra</strong> ofrezco una guía sensible, profesional y creativa para escritores de ficción, cuentos, romance o fantasía.</p>
+      </div>
+      <img src="https://i.postimg.cc/rmkqRrsF/136880960-13cab39e-5bf5-4e78-89da-0f5c5524125c.jpg" alt="Escritora" class="w-full rounded-md shadow-md" />
+    </div>
+  </section>
+
+  <!-- BENEFICIOS -->
+  <section class="bg-gray-50 py-16 px-6">
+    <div class="max-w-5xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-12">¿Qué puedes hacer por tu libro?</h2>
+      <div class="grid md:grid-cols-3 gap-8 text-left">
+        <div>
+          <h3 class="text-xl font-semibold mb-2">Asesoramiento literario</h3>
+          <p>Te ayudo a pulir tu manuscrito para que llegue preparado a sus lectores y lectoras.</p>
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold mb-2">Informe de lectura</h3>
+          <p>Recibes una lectura profesional con muchas ideas para llevar tu historia al siguiente nivel.</p>
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold mb-2">Marca personal</h3>
+          <p>Conectas con personas reales que van a enamorarse de tus textos, antes incluso de publicarlos.</p>
+        </div>
+      </div>
+      <div class="mt-10">
+        <img src="https://i.postimg.cc/bNsdh12K/29243790-VEC-SAV-346-02.jpg" alt="Lectura editorial" class="mx-auto max-w-xl rounded-md shadow-md" />
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMULARIO -->
+  <section id="contacto" class="py-16 px-6 max-w-3xl mx-auto">
+    <h2 class="text-3xl font-bold mb-6 text-center">¿Hablamos? El momento es ahora.</h2>
+    <form action="mailto:tierradetextos@outlook.com" method="POST" enctype="text/plain" class="space-y-6 bg-white p-8 shadow-md rounded-lg">
+      <div>
+        <label for="nombre" class="block font-medium mb-1">Nombre</label>
+        <input type="text" id="nombre" name="Nombre" required class="w-full border border-gray-300 px-4 py-2 rounded-md" />
+      </div>
+      <div>
+        <label for="email" class="block font-medium mb-1">Correo electrónico</label>
+        <input type="email" id="email" name="Email" required class="w-full border border-gray-300 px-4 py-2 rounded-md" />
+      </div>
+      <div>
+        <label for="mensaje" class="block font-medium mb-1">Cuéntame sobre tu libro</label>
+        <textarea id="mensaje" name="Mensaje" rows="5" required class="w-full border border-gray-300 px-4 py-2 rounded-md"></textarea>
+      </div>
+      <button type="submit" class="bg-blue-600 text-white px-6 py-3 rounded-md hover:bg-blue-700 transition">Enviar</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-100 py-6 text-center text-sm text-gray-600">
+    <p>&copy; 2025 Texterra. Todos los derechos reservados.</p>
+    <p>Contacto: <a href="mailto:tierradetextos@outlook.com" class="text-blue-600">tierradetextos@outlook.com</a></p>
+  </footer>
+
+</body>
+</html>
